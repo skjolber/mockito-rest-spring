@@ -64,7 +64,7 @@
 		<jakarta-annotation.version>3.0.0</jakarta-annotation.version>
 		<jackson-nullable.version>0.2.13</jackson-nullable.version>
 		<jetty.version>12.1.15</jetty.version>
-		<tomcat.version>11.0.27</tomcat.version>
+		<tomcat.version>11.0.29</tomcat.version>
 		<undertow.version>2.4.4.Final</undertow.version>
 		<undertow-servlet.version>2.0.3.Final</undertow-servlet.version>
 		<jackson.version>2.23.0</jackson.version>
